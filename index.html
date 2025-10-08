@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css">
+  <title>Age Calculator</title>
+</head>
+<body>
+  <div class="container">
+    <h2>Age Calculator</h2>
+
+    <label>Today's Date</label>
+    <input type="date" id="today">
+
+    <label>Date of Birth</label>
+    <input type="date" id="dob">
+
+    <div class="buttons">
+      <button onclick="calculateAge()">Calculate</button>
+      <button onclick="clearFields()">Clear</button>
+    </div>
+
+    <div class="result-box">
+      <h3>Age</h3>
+      <div class="value"><span>Years:</span><span id="years">--</span></div>
+      <div class="value"><span>Months:</span><span id="months">--</span></div>
+      <div class="value"><span>Days:</span><span id="days">--</span></div>
+    </div>
+
+    <div class="result-box">
+      <h3>Next Birthday</h3>
+      <div class="value"><span>Months:</span><span id="nextMonths">--</span></div>
+      <div class="value"><span>Days:</span><span id="nextDays">--</span></div>
+    </div>
+
+    <div class="result-box extra">
+      <p>Total Years: <span id="totalYears">--</span></p>
+      <p>Total Months: <span id="totalMonths">--</span></p>
+    </div>
+  </div>
+</body>
+<script src="index.js"></script>
+
+</html>
